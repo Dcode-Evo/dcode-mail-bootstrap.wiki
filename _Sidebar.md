@@ -1,6 +1,6 @@
 # Bootstrap
 [Layout](Layout)    
 Grid system    
-Buttons     
+[Buttons](layout)     
 Utilities    
 Resets    
