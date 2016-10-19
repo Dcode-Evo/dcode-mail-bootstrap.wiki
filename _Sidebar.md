@@ -1,5 +1,5 @@
 # Mail Bootstrap
-[Home](Home)
+[Home](Home)    
 [Layout](Layout)    
 [Buttons](Buttons)     
 ~~Grid system~~    

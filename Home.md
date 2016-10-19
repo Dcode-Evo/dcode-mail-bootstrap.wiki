@@ -6,7 +6,7 @@ Inspired by the famous CSS framework, this "framework" tends to provide somethin
 faster.
 
 ## Navigation
-- [Layout](Layout)
+- [Layout](Layout)    
 - [Buttons](Buttons)
 - Grid system
 - Utilities
