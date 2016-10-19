@@ -1,6 +1,4 @@
-# Bootstrap for emails by Dcode
+# Layout
 
-## Layout
-
-### Base structure of an email
+## Base structure of an email
 
