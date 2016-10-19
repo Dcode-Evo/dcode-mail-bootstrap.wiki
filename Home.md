@@ -1,10 +1,13 @@
-# Bootstrap CSS for emails by Dcode
+# Mail Bootstrap by Dcode
 
 ## Overview
 
-## CSS
+Inspired by the famous CSS framework, this "framework" tends to provide something global and reusable to build emails
+faster.
+
+## Navigation
 - [Layout](Layout)
-- Grid system
 - [Buttons](Buttons)
+- Grid system
 - Utilities
 - Resets

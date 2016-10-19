@@ -1,6 +1,6 @@
-# Bootstrap
+# Mail Bootstrap
 [Layout](Layout)    
-Grid system    
-[Buttons](layout)     
-Utilities    
-Resets    
+[Buttons](Buttons)     
+~~Grid system~~    
+~~Utilities~~    
+~~Resets~~    
