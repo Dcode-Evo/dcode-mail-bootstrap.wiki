@@ -3,8 +3,8 @@
 ## Overview
 
 ## CSS
-- Resets
-- Layout
+- [Layout](Layout)
 - Grid system
 - Buttons
 - Utilities
+- Resets
