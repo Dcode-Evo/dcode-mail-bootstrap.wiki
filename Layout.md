@@ -21,7 +21,9 @@
 - [#content](#content)
 - [.container](#container)
 - [.content-inner](#content-inner)
+
 ---
+
 ## .body
 This table allows you to define the background color of the whole space around the email. It takes 100% widht of the mail client view (if possible). 
 
